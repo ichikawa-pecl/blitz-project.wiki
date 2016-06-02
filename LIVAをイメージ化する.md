@@ -14,19 +14,19 @@ LIVA_image_dataのしたにsystemディレクトリを作成しておく
  - Unit.tgz : tgr xxx
  - Fonts_master.tgz : tgr xxxx
 
-1. Arch Linuxを起動する  
+* Arch Linuxを起動する  
 LIVAにUSBで外付けDVDを接続して電源を入れる（前準備のDVDを入れておく）  
 F7キーを押し続けてブートメニューを表示させる  
 DVDを選択してDVD起動する  
 しばらくするとArch Linuxが起動する  
 
-2. イメージデータをSSDに書き込む  
+* イメージデータをSSDに書き込む  
+下記コマンドをキーボードから打ち込む  
 su  
 mkdir /tmp/usb  
 mount /dev/sda1 /tmp/usb  
 cd /tmp/usb/LIVA_image_data  
 ./image.sh  
-
 おわったらrebootコマンドで再起動する  
 
 
