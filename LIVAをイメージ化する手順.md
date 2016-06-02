@@ -13,8 +13,9 @@ LIVA_image_dataのしたに「system」ディレクトリを作成しておく
 ubuntuで動いている環境下でアーカイブファイルを作成する  
 作成するディレクトリは/home/lyric
  - Proxy_master.tgz : tgr xxxx
- - Unit.tgz : tgr xxx
+ - Unity.tgz : tgr xxx
  - Fonts_master.tgz : tgr xxxx
+※githubのLIVA_image_dataはFonts_master.tgzはまだ未サポートです。（Unity.tgzに含まれてないとダメ）
 
 4. Arch Linuxを起動する  
 LIVAにUSB外付けDVDを接続して電源を入れる（前準備のDVDを入れておく）  
