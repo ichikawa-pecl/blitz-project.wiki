@@ -12,9 +12,9 @@ LIVA_image_dataのしたに「system」ディレクトリを作成しておく
 3. systemにコピーするファイルを作成してUSBメモリのLIVA_image_data/systemにコピーする  
 ubuntuで動いている環境下でアーカイブファイルを作成する  
 作成するディレクトリは/home/lyric
- - Proxy_master.tgz : tgr xxxx  
- - Unit.tgz : tgr xxx  
- - Fonts_master.tgz : tgr xxxx  
+ - Proxy_master.tgz : tgr xxxx
+ - Unit.tgz : tgr xxx
+ - Fonts_master.tgz : tgr xxxx
 
 4. Arch Linuxを起動する  
 LIVAにUSB外付けDVDを接続して電源を入れる（前準備のDVDを入れておく）  
