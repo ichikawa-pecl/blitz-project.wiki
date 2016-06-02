@@ -14,7 +14,7 @@ ubuntuで動いている環境下でアーカイブファイルを作成する
 作成するディレクトリは/home/lyric
  - Proxy_master.tgz : tgr xxxx
  - Unity.tgz : tgr xxx
- - Fonts_master.tgz : tgr xxxx
+ - Fonts_master.tgz : tgr xxxx  
 ※githubのLIVA_image_dataはFonts_master.tgzはまだ未サポートです。（Unity.tgzに含まれてないとダメ）
 
 4. Arch Linuxを起動する  
