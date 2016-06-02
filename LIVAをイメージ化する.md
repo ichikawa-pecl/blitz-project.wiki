@@ -9,7 +9,7 @@ LIVAにUSBで外付けDVDをつなげてArch Linuxを起動してパーティシ
 gihhun からLIVA_image_dataをダウンロードしてUSBメモリのルートにコピーする  
 LIVA_image_dataのしたにsystemディレクトリを作成しておく
 
-* SYSTEMにコピーするファイルを作成してコピーする
+* SYSTEMにコピーするファイルを作成してコピーする  
  - Proxy_master.tgz : tgr xxxx
  - Unit.tgz : tgr xxx
  - Fonts_master.tgz : tgr xxxx
