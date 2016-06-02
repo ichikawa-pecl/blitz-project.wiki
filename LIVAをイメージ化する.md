@@ -3,9 +3,9 @@ LIVAにUSBで外付けDVDをつなげてArch Linuxを起動してパーティシ
 * 前準備  
 [archlinux-yyyy.mm.dd-dual.iso](http://mirrors.abscission.net/archlinux/iso/)をダウンロードしてDVDに書込む  
 例えば、2016.06.01/ をクリックして「archlinux-2016.01.01-dual.iso」をダウンロードする  
-※archinuxを仕様するのは軽量なので起動が早くUSBメモリーに名称が依存しないメリットがある  
+※Arch Linuxを仕様するのは軽量なので起動が早くUSBメモリーの名称が依存しないメリットがある  
 
 *2カーネルとユーザーランドのデータをUSBに用意する　　
-gihhun からLIVA_image_dataをダウンロードしてUSBにコピーする
+gihhun からLIVA_image_dataをダウンロードしてUSBのルートにコピーする
 
 
