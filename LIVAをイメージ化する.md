@@ -1,4 +1,4 @@
-###LIVAにUSBで外付けDVDをつなげてArch Linuxを起動してパーティション作成とフォーマット、BOOTとSYSTEMにファイルをコピーする
+**LIVAにUSBで外付けDVDをつなげてArch Linuxを起動してパーティション作成とフォーマット、BOOTとSYSTEMにファイルをコピーする
 
 *前準備
 [archlinux-yyyy.mm.dd-dual.iso](http://mirrors.abscission.net/archlinux/iso/)をダウンロードしてDVDに書込む　　
