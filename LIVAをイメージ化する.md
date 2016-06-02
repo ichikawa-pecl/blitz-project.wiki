@@ -5,7 +5,7 @@ LIVAにUSBで外付けDVDをつなげてArch Linuxを起動してパーティシ
 例えば、2016.06.01/ をクリックして「archlinux-2016.01.01-dual.iso」をダウンロードする  
 ※Arch Linuxを仕様するのは軽量なので起動が早くUSBメモリーの名称が依存しないメリットがある  
 
-*2カーネルとユーザーランドのデータをUSBに用意する　　
-gihhun からLIVA_image_dataをダウンロードしてUSBのルートにコピーする
+* カーネルとユーザーランドのデータをUSBに用意する  
+gihhun からLIVA_image_dataをダウンロードしてUSBのルートにコピーする  
 
 
