@@ -11,11 +11,11 @@ LIVA_image_dataのしたに「system」ディレクトリを作成しておく
 
 3. systemにコピーするファイルを作成してUSBメモリのLIVA_image_data/systemにコピーする  
 ubuntuで動いている環境下でアーカイブファイルを作成する  
-作成するディレクトリは/home/lyric
+作成するのは /home/lyric ディレクトリで下記アーカイブを作成する
  - Proxy_master.tgz : tgr xxxx
  - Unity.tgz : tgr xxx
  - Fonts_master.tgz : tgr xxxx  
-※githubのLIVA_image_dataはFonts_master.tgzはまだ未サポートです。  
+※現在のLIVA_image_dataではFonts_master.tgzがまだ未サポートです。  
 　Unity.tgzに含まれてないとダメで、近々に対応予定
 
 4. Arch Linuxを起動する  
