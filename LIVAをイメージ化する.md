@@ -1,23 +1,23 @@
-LIVAにUSBで外付けDVDをつなげてArch Linuxを起動してパーティション作成とフォーマットして、USBメモリからBOOTとSYSTEMにファイルをコピーする
+LIVAにUSBの外付けDVDをつなげてArch Linuxを起動してパーティション作成とフォーマットをして、USBメモリからBOOTとSYSTEMにファイルをコピーする
 
 * 前準備  
 [archlinux-yyyy.mm.dd-dual.iso](http://mirrors.abscission.net/archlinux/iso/)をダウンロードしてDVDに書込む  
 例えば、2016.06.01/ をクリックして「archlinux-2016.01.01-dual.iso」をダウンロードする  
-※Arch Linuxを仕様するのは軽量なので起動が早くUSBメモリの名称が依存しないメリットがある  
+※Arch Linuxを使用するのは軽量なので起動が早くUSBメモリの名称が依存しないメリットがある  
 
 * カーネルとユーザーランドのデータをUSBに用意する  
 gihhun からLIVA_image_dataをダウンロードしてUSBメモリのルートにコピーする  
-LIVA_image_dataのしたにsystemディレクトリを作成しておく
+LIVA_image_dataのしたに「system」ディレクトリを作成しておく
 
-* SYSTEMにコピーするファイルを作成してUSBメモリのLIVA_image_data/systemにコピーする
+* systemにコピーするファイルを作成してUSBメモリのLIVA_image_data/systemにコピーする
  - Proxy_master.tgz : tgr xxxx
  - Unit.tgz : tgr xxx
  - Fonts_master.tgz : tgr xxxx
 
 * Arch Linuxを起動する  
-LIVAにUSBで外付けDVDを接続して電源を入れる（前準備のDVDを入れておく）  
+LIVAにUSBの外付けDVDを接続して電源を入れる（前準備のDVDを入れておく）  
 F7キーを押し続けてブートメニューを表示させる  
-DVDを選択してDVD起動する  
+DVDを選択してDVDから起動する  
 しばらくするとArch Linuxが起動する  
 
 * イメージデータをSSDに書き込む  
