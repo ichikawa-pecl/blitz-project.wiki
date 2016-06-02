@@ -1,4 +1,4 @@
-LIVAにUSBの外付けDVDをつなげてArch Linuxを起動してパーティション作成とフォーマットをして、USBメモリからBOOTとSYSTEMパーティションにファイルをコピーする
+LIVAにUSB外付けDVDをつなげてArch Linuxを起動してパーティション作成とフォーマットをして、USBメモリからBOOTとSYSTEMパーティションにファイルをコピーする
 
 * 前準備  
 [archlinux-yyyy.mm.dd-dual.iso](http://mirrors.abscission.net/archlinux/iso/)をダウンロードしてDVDに書込む  
@@ -15,7 +15,7 @@ LIVA_image_dataのしたに「system」ディレクトリを作成しておく
  - Fonts_master.tgz : tgr xxxx
 
 * Arch Linuxを起動する  
-LIVAにUSBの外付けDVDを接続して電源を入れる（前準備のDVDを入れておく）  
+LIVAにUSB外付けDVDを接続して電源を入れる（前準備のDVDを入れておく）  
 F7キーを押し続けてブートメニューを表示させる  
 DVDを選択してDVDから起動する  
 しばらくするとArch Linuxが起動する  
