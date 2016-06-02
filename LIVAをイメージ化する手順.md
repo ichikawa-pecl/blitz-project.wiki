@@ -10,7 +10,7 @@ gihhun からLIVA_image_dataをダウンロードしてUSBメモリのルート�
 LIVA_image_dataのしたに「system」ディレクトリを作成しておく
 
 * systemにコピーするファイルを作成してUSBメモリのLIVA_image_data/systemにコピーする  
- - Proxy_master.tgz : tgr xxxx  
+- Proxy_master.tgz : tgr xxxx  
  - Unit.tgz : tgr xxx  
  - Fonts_master.tgz : tgr xxxx  
 
