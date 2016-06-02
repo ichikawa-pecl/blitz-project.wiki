@@ -30,6 +30,7 @@ mount /dev/sda1 /tmp/usb
 cd /tmp/usb/LIVA_image_data  
 ./image.sh  
 おわったらrebootコマンドで再起動する  
+おしまい
 
 ### image.sh
 このスクリプトは「LIVA-IMAGE.doc」の「２．LIVAイメージ化手順」を行っている  
