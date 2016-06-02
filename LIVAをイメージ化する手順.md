@@ -6,7 +6,7 @@ LIVAにUSB外付けDVDをつなげてArch Linuxを起動してパーティショ
 ※Arch Linuxを使用するのは軽量なので起動が早くUSBメモリの名称が依存しないメリットがある  
 
 2. カーネルとユーザーランドのデータをUSBメモリに用意する  
-gihhun からLIVA_image_dataをダウンロードしてUSBメモリのルートにコピーする  
+xxxxxx からLIVA_image_dataをダウンロードしてUSBメモリのルートにコピーする  
 LIVA_image_dataのしたに「system」ディレクトリを作成しておく
 
 3. systemにコピーするファイルを作成してUSBメモリのLIVA_image_data/systemにコピーする  
@@ -16,7 +16,7 @@ ubuntuで動いている環境下でアーカイブファイルを作成する
  - Unity.tgz : tgr xxx
  - Fonts_master.tgz : tgr xxxx  
 ※githubのLIVA_image_dataはFonts_master.tgzはまだ未サポートです。  
-Unity.tgzに含まれてないとダメ、近々にアップデート予定
+　Unity.tgzに含まれてないとダメで、近々に対応予定
 
 4. Arch Linuxを起動する  
 LIVAにUSB外付けDVDを接続して電源を入れる（前準備のDVDを入れておく）  
