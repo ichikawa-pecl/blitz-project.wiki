@@ -1,1 +1,1 @@
-Welcome to the blitz-project wiki!
+確認用
